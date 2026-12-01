@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 import '../../core/app_gradient.dart';
 
@@ -28,32 +29,83 @@ class HomeScreen extends StatelessWidget {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  const Icon(
-                    Icons.check_circle_outline,
-                    color: Colors.white,
-                    size: 80,
-                  ),
-                  const SizedBox(height: 20),
-                  const Text(
-                    'Selamat berhasil masuk , sekarang anda berada di homepage',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 28,
-                      fontWeight: FontWeight.bold,
+                  Image.asset('assets/fix-logo.jpg'),
+                  const SizedBox(height: 70),
+                  ElevatedButton.icon(
+                    onPressed: onLogoutPressed,
+                    icon: const Icon(Icons.square),
+                    label: Text('BLOCK', style: GoogleFonts.jaro(fontSize: 35)),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: const Color(0xFFCC0000),
+                      foregroundColor: Colors.white,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 50,
+                        vertical: 17,
+                      ),
                     ),
                   ),
-                  const SizedBox(height: 12),
-                  Text(
-                    message,
-                    textAlign: TextAlign.center,
-                    style: const TextStyle(color: Colors.white70, fontSize: 16),
+                  SizedBox(height: 20),
+                  ElevatedButton.icon(
+                    onPressed: onLogoutPressed,
+                    icon: const Icon(Icons.add_box),
+                    label: Text(
+                      'TETRIS',
+                      style: GoogleFonts.jaro(fontSize: 35),
+                    ),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: const Color.fromARGB(255, 14, 219, 42),
+                      foregroundColor: const Color.fromARGB(255, 255, 255, 255),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 50,
+                        vertical: 17,
+                      ),
+                    ),
                   ),
-                  const SizedBox(height: 8),
-                  Text(
-                    email,
-                    textAlign: TextAlign.center,
-                    style: const TextStyle(color: Colors.white70, fontSize: 14),
+                  SizedBox(height: 20),
+                  ElevatedButton.icon(
+                    onPressed: onLogoutPressed,
+                    icon: const Icon(Icons.leaderboard),
+                    label: Text(
+                      'LEADERBOARD',
+                      style: GoogleFonts.jaro(fontSize: 32),
+                    ),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: const Color.fromARGB(255, 234, 203, 3),
+                      foregroundColor: const Color.fromARGB(255, 255, 255, 255),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 5,
+                        vertical: 17,
+                      ),
+                    ),
+                  ),
+                  SizedBox(height: 20),
+                  ElevatedButton.icon(
+                    onPressed: onLogoutPressed,
+                    icon: const Icon(Icons.gamepad_rounded),
+                    label: Text(
+                      'MORE GAMES',
+                      style: GoogleFonts.jaro(fontSize: 35),
+                    ),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: const Color.fromARGB(255, 0, 86, 215),
+                      foregroundColor: const Color.fromARGB(255, 255, 255, 255),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 5,
+                        vertical: 17,
+                      ),
+                    ),
                   ),
                   const SizedBox(height: 28),
                   ElevatedButton.icon(
